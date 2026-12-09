@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.6
+Date: 2026-12-09
+  Changes:
+    - target Factorio 2.1 (#207, thanks @Avalons78)
+---------------------------------------------------------------------------------------------------
 Version: 1.0.5
 Date: 2025-01-01
   Bugfixes:
@@ -73,7 +78,7 @@ Date: 2024-12-18
     - known bug: it is possible to add the same location multiple times, in different sites;
       previously, this was masked by the site auto-name conflict bug, but fixing it correctly
       is much more difficult than asking players to delete duplicates themselves. Sorry :(
-  Remote Interface:
+  Optimizations:
     - remove the remote call `reset_player` (fake players haven't existed for a long time!)
     - validate input to `set_filter` (it should be an actual filter)
     - remove deprecated `show_expando` and `hide_expando`
