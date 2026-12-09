@@ -896,8 +896,8 @@ end
 
 ---@param event EventData.on_tick
 local function on_tick_internal_with_profiling(event)
-    local big_stopwatch = game.create_profiler()
-    local stopwatch = game.create_profiler()
+    local big_stopwatch = helpers.create_profiler()
+    local stopwatch = helpers.create_profiler()
     ore_tracker.on_tick(event)
     stopwatch.stop()
     profiler_output("ore_tracker", stopwatch)

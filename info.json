@@ -1,7 +1,7 @@
 {
     "name": "YARM",
     "version": "1.0.5",
-    "factorio_version": "2.0",
+    "factorio_version": "2.1",
     "title": "YARM - Resource Monitor",
     "author": "Mithaldu (current maintainer) and Narc",
     "homepage": "https://github.com/narc0tiq/YARM",
